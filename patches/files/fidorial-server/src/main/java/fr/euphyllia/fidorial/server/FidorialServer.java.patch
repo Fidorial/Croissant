@@ -1,0 +1,13 @@
+diff --git a/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java b/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java
+index 43fa10b38b224240bf01735dae11fa0816a348ae..cb726aa659f1f86da050f6faa724cc61453a3407 100644
+--- a/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java
++++ b/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java
+@@ -337,7 +337,7 @@ public final class FidorialServer implements Server {
+ 
+     @Override
+     public String brandName() {
+-        return "Fidorial";
++        return moe.euphyllia.croissant.Croissant.NAME; // Croissant - brand
+     }
+ 
+     @Override

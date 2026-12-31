@@ -1,0 +1,13 @@
+diff --git a/fidorial-server/build.gradle.kts b/fidorial-server/build.gradle.kts
+index 08085eacb6164d7dcdfffffc5f2c73c9b064c009..3f72b7f8dc69de9eae41fe8af0f499a932e96e26 100644
+--- a/fidorial-server/build.gradle.kts
++++ b/fidorial-server/build.gradle.kts
+@@ -213,7 +213,7 @@ val bootstrapJar =
+         group = "build"
+         description = "The distributable server jar: launcher + Fidorial's own code, no third-party libraries."
+ 
+-        archiveBaseName.set("Fidorial")
++        archiveBaseName.set("Croissant") // Croissant - brand
+         archiveClassifier.set("")
+ 
+         from(zipTree(bootstrapLauncherResolvable.flatMap { it.elements.map { it.single().asFile } }))

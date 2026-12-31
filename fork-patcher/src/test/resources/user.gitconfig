@@ -1,0 +1,35 @@
+# Settings a user may have, which must not change the patches nor stop the tasks
+[user]
+	useConfigOnly = true
+[commit]
+	gpgSign = true
+	template = /missing
+[tag]
+	gpgSign = true
+[gpg]
+	program = /missing
+[core]
+	hooksPath = /missing
+	autocrlf = true
+	quotePath = true
+	pager = /missing
+[diff]
+	noprefix = true
+	external = /missing
+	context = 0
+	algorithm = patience
+[format]
+	signature = Sent from my computer
+	attach = true
+	numbered = true
+	coverLetter = true
+	subjectPrefix = RFC
+[apply]
+	whitespace = error
+[rebase]
+	autoSquash = true
+	missingCommitsCheck = error
+[merge]
+	conflictStyle = diff3
+[color]
+	ui = always

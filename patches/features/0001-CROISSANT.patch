@@ -1,0 +1,18 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Euphyllia Bierque <bierque.euphyllia@gmail.com>
+Date: Thu, 31 Dec 2026 11:22:44 +0100
+Subject: [PATCH] CROISSANT !
+
+
+diff --git a/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java b/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java
+index cb726aa659f1f86da050f6faa724cc61453a3407..8549d8b9efacaa7d85f8842725b92be302a3c552 100644
+--- a/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java
++++ b/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/FidorialServer.java
+@@ -93,6 +93,7 @@ public final class FidorialServer implements Server {
+         final BuildSpecification build = VersionConstants.BUILD;
+         LOGGER.info("Starting Fidorial {} for Minecraft {} ({})", build.apiVersion(), build.minecraftVersion().name(),
+                 build.buildNumber().isPresent() ? "build " + build.buildNumber().getAsInt() : "local");
++        LOGGER.info("This server is {}, a fork of Fidorial", moe.euphyllia.croissant.Croissant.NAME); // Croissant - say who we are
+         LOGGER.debug("Version {}, protocol {}, data version {}", build.version(), build.protocolVersion(), DATA_VERSION);
+ 
+         GameBootstrap.bootstrap();

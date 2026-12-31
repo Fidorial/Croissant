@@ -1,0 +1,13 @@
+diff --git a/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/update/GitHubReleases.java b/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/update/GitHubReleases.java
+index 7623891876c305bd5612533142ec72a174b5bc21..bd2e97a985d007966b7e3f34da1c588af85a7be8 100644
+--- a/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/update/GitHubReleases.java
++++ b/fidorial-server/src/main/java/fr/euphyllia/fidorial/server/update/GitHubReleases.java
+@@ -30,7 +30,7 @@ import java.util.Optional;
+  */
+ public final class GitHubReleases {
+ 
+-    public static final URI RELEASES = URI.create("https://api.github.com/repos/Fidorial/Fidorial/releases?per_page=100");
++    public static final URI RELEASES = URI.create("https://api.github.com/repos/" + moe.euphyllia.croissant.Croissant.REPOSITORY + "/releases?per_page=100"); // Croissant - our own builds
+ 
+     private static final Duration TIMEOUT = Duration.ofSeconds(20);
+     private static final int OK = 200;
